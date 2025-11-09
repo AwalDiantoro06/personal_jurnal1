@@ -103,7 +103,7 @@ class _HomePageState extends State<HomePage> {
 class NoteDetailPage extends StatefulWidget {
   final Note note;
 
-  const NoteDetailPage({Key? key, required this.note}) : super(key: key);
+  const NoteDetailPage({super.key, required this.note});
 
   @override
   State<NoteDetailPage> createState() => _NoteDetailPageState();
